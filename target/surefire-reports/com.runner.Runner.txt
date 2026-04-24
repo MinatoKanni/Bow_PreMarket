@@ -1,0 +1,76 @@
+-------------------------------------------------------------------------------
+Test set: com.runner.Runner
+-------------------------------------------------------------------------------
+Tests run: 16, Failures: 0, Errors: 16, Skipped: 0, Time elapsed: 11.17 s <<< FAILURE! -- in com.runner.Runner
+Navia Online Trading Market Login.Login Navia -- Time elapsed: 0.855 s <<< ERROR!
+[ATU Test Recorder Exception] Directory "target\VideoRecording" does not exist.
+	at atu.testrecorder.ATUTestRecorder.<init>(ATUTestRecorder.java:184)
+	at com.stepdefinition.ScreenShort.beforeTest(ScreenShort.java:40)
+
+Navia Online Trading Market Login.Login Navia -- Time elapsed: 0.962 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "atu.testrecorder.ATUTestRecorder.stop()" because "com.stepdefinition.ScreenShort.recorder" is null
+	at com.stepdefinition.ScreenShort.afterTest(ScreenShort.java:57)
+
+Navia Online Trading Market Login.Add and Remove Any Script and Verify -- Time elapsed: 0.254 s <<< ERROR!
+[ATU Test Recorder Exception] Directory "target\VideoRecording" does not exist.
+	at atu.testrecorder.ATUTestRecorder.<init>(ATUTestRecorder.java:184)
+	at com.stepdefinition.ScreenShort.beforeTest(ScreenShort.java:40)
+
+Navia Online Trading Market Login.Add and Remove Any Script and Verify -- Time elapsed: 0.267 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "atu.testrecorder.ATUTestRecorder.stop()" because "com.stepdefinition.ScreenShort.recorder" is null
+	at com.stepdefinition.ScreenShort.afterTest(ScreenShort.java:57)
+
+Navia Online Trading Market Login.Payin - Withdraw Money from Navia -- Time elapsed: 0.214 s <<< ERROR!
+[ATU Test Recorder Exception] Directory "target\VideoRecording" does not exist.
+	at atu.testrecorder.ATUTestRecorder.<init>(ATUTestRecorder.java:184)
+	at com.stepdefinition.ScreenShort.beforeTest(ScreenShort.java:40)
+
+Navia Online Trading Market Login.Payin - Withdraw Money from Navia -- Time elapsed: 0.269 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "atu.testrecorder.ATUTestRecorder.stop()" because "com.stepdefinition.ScreenShort.recorder" is null
+	at com.stepdefinition.ScreenShort.afterTest(ScreenShort.java:57)
+
+Navia Online Trading Market Login.Payin - Add Money to Navia via UPI -- Time elapsed: 0.146 s <<< ERROR!
+[ATU Test Recorder Exception] Directory "target\VideoRecording" does not exist.
+	at atu.testrecorder.ATUTestRecorder.<init>(ATUTestRecorder.java:184)
+	at com.stepdefinition.ScreenShort.beforeTest(ScreenShort.java:40)
+
+Navia Online Trading Market Login.Payin - Add Money to Navia via UPI -- Time elapsed: 0.151 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "atu.testrecorder.ATUTestRecorder.stop()" because "com.stepdefinition.ScreenShort.recorder" is null
+	at com.stepdefinition.ScreenShort.afterTest(ScreenShort.java:57)
+
+Navia Online Trading Market Login.User Check The Mutual Fund - UPI Payment - functionality -- Time elapsed: 0.166 s <<< ERROR!
+[ATU Test Recorder Exception] Directory "target\VideoRecording" does not exist.
+	at atu.testrecorder.ATUTestRecorder.<init>(ATUTestRecorder.java:184)
+	at com.stepdefinition.ScreenShort.beforeTest(ScreenShort.java:40)
+
+Navia Online Trading Market Login.User Check The Mutual Fund - UPI Payment - functionality -- Time elapsed: 0.183 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "atu.testrecorder.ATUTestRecorder.stop()" because "com.stepdefinition.ScreenShort.recorder" is null
+	at com.stepdefinition.ScreenShort.afterTest(ScreenShort.java:57)
+
+Navia Online Trading Market Login.Verify Charts - Nifty 50 Candle View -- Time elapsed: 0.165 s <<< ERROR!
+[ATU Test Recorder Exception] Directory "target\VideoRecording" does not exist.
+	at atu.testrecorder.ATUTestRecorder.<init>(ATUTestRecorder.java:184)
+	at com.stepdefinition.ScreenShort.beforeTest(ScreenShort.java:40)
+
+Navia Online Trading Market Login.Verify Charts - Nifty 50 Candle View -- Time elapsed: 0.173 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "atu.testrecorder.ATUTestRecorder.stop()" because "com.stepdefinition.ScreenShort.recorder" is null
+	at com.stepdefinition.ScreenShort.afterTest(ScreenShort.java:57)
+
+Navia Online Trading Market Login.Verify Charts - SENSEX Candle View -- Time elapsed: 0.152 s <<< ERROR!
+[ATU Test Recorder Exception] Directory "target\VideoRecording" does not exist.
+	at atu.testrecorder.ATUTestRecorder.<init>(ATUTestRecorder.java:184)
+	at com.stepdefinition.ScreenShort.beforeTest(ScreenShort.java:40)
+
+Navia Online Trading Market Login.Verify Charts - SENSEX Candle View -- Time elapsed: 0.160 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "atu.testrecorder.ATUTestRecorder.stop()" because "com.stepdefinition.ScreenShort.recorder" is null
+	at com.stepdefinition.ScreenShort.afterTest(ScreenShort.java:57)
+
+Navia Online Trading Market Login.Verify Charts - ICICIBANK and HDFCBANK F&O -- Time elapsed: 0.134 s <<< ERROR!
+[ATU Test Recorder Exception] Directory "target\VideoRecording" does not exist.
+	at atu.testrecorder.ATUTestRecorder.<init>(ATUTestRecorder.java:184)
+	at com.stepdefinition.ScreenShort.beforeTest(ScreenShort.java:40)
+
+Navia Online Trading Market Login.Verify Charts - ICICIBANK and HDFCBANK F&O -- Time elapsed: 0.141 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "atu.testrecorder.ATUTestRecorder.stop()" because "com.stepdefinition.ScreenShort.recorder" is null
+	at com.stepdefinition.ScreenShort.afterTest(ScreenShort.java:57)
+
